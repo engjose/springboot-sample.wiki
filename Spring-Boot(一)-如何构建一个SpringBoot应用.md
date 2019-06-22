@@ -19,7 +19,7 @@ SpringBoot的出现主要简化了Spring复杂的开发流程, 内置Tomcat容�
 
 1.我们创建好第一个springboot-sample项目之后, 为了能更贴近企业的项目架构我们会一步步演进, 至此请删除src/下的所有目录和文件, 只保留pom. 我们将这个工程作为父项目
 
-2.配置父项目的pom.xml文件, 这里引入了kano-dependencies, 这个工程使我们所有项目的父项目,具体可见 https://github.com/engjose/kona-dependencies, 并且modules 中引入了springboot-sample-web, 详见4
+2.配置父项目的pom.xml文件, 这里引入了kano-dependencies, 这个工程使我们所有项目的父项目,具体可见 https://github.com/engjose/kona-dependencies, 你可以将kona-dependencies项目克隆下来编译后deploy到自己的私服或者本地仓库. 并且modules 中引入了springboot-sample-web, 详见4
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
