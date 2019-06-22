@@ -151,7 +151,7 @@ public class TestController {
 2019-06-21 15:05:50.598  INFO 20975 --- [           main] c.k.s.s.w.SpringbootSampleWebApplication : Started SpringbootSampleWebApplication in 2.389 seconds (JVM running for 3.011)
 ```
 
-3.我们访问http://localhost:8080/test/hello 已经出现了Hello Spring Boot, 至此我们没有配置一个web.xml 没有配置servlet,我们的web项目已经起来, 是不是很酷
+3.我们访问http://localhost:8080/test/hello 已经出现了Hello Spring Boot, 至此我们没有配置一个web.xml 没有配置servlet,我们的web项目已经起来了, 是不是很酷
 
 ### 启动Banner
 SpringBoot启动的时候会有一个图标我们称之为Banner, 原始图形如下: 这个是可以修改的, 如果我需要我们可以自行修改
