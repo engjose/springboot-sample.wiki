@@ -154,7 +154,7 @@ public class TestController {
 3.我们访问http://localhost:8080/test/hello 已经出现了Hello Spring Boot, 至此我们没有配置一个web.xml 没有配置servlet,我们的web项目已经起来了, 是不是很酷
 
 ### 启动Banner
-SpringBoot启动的时候会有一个图标我们称之为Banner, 原始图形如下: 这个是可以修改的, 如果我需要我们可以自行修改
+SpringBoot启动的时候会有一个图标我们称之为Banner, 原始图形如下: 这个是可以修改的, 如果需要我们可以自行修改
 
 ```dsconfig
   .   ____          _            __ _ _
