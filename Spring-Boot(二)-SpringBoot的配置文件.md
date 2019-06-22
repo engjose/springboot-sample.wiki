@@ -64,7 +64,7 @@ student.studentAge=22
 student.studentName=TaoQi
 ```
 
-2.创建一个配置类: ConfigurationProperties 指定配置前缀的, PropertySource指定配置文件
+2.创建一个配置类: @ConfigurationProperties 注解用来指定配置前缀, @PropertySource用来指定配置文件
 ```java
 @Component
 @ConfigurationProperties(prefix = "student")
