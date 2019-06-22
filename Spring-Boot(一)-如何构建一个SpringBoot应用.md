@@ -1,5 +1,3 @@
-# Spring-Boot(1) 如何构建一个SpringBoot应用
-
 ### 为什么SpringBoot
 在没有SpringBoot的时候我们搭建一个Spring Web项目需要配置很多繁琐的xml配置文件, 还需要自己去整合各种jar包依赖, 甚至有时候还会出现各种配置问题,让我们摸不着头脑. 是不是你也有相同的感触, 如果有那就一起打开胸怀拥抱SpringBoot吧
 
