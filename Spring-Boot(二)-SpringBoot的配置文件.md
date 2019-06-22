@@ -2,7 +2,7 @@
 在上一章节中我们已经知道SpringBoot采取约定大于配置的方式来进行开发, 这是一种很轻便的设计模式, 只要我们遵从springboot的规范, 它就能帮我们做很多的事情,但是有时候我们还需要进行业务配置参数, 并且还需要分环境配置, 接下来我们就讲讲如何配置自定义参数
 
 ### 编写自定义配置文件
-SpringBoot提供了两种配置文件, 一种是基于properties的,我们都很熟悉, 一种是yaml/ yml 结尾的文件, 我个人比较推崇yaml/yml 所以接下来的配置中都采用yml格式. 
+SpringBoot提供了两种配置文件, 一种是基于properties的,我们都很熟悉, 一种是yaml/ yml 结尾的文件, 我个人比较推崇yaml/yml,所以接下来的配置中都采用yml格式. 
 
 1.我们将刚才生成的项目application.properties 改名为application.yml, 注意这里springBoot约定, 必须为application-{环境} 开头这样的命名规范
 
