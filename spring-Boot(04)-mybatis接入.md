@@ -26,7 +26,7 @@
         </dependency>
 ```
 ## 配置数据源
-在主配置文件中配置如下配置bootstrap.yml
+- 在主配置文件中配置如下配置bootstrap.yml
 ```yml
   # 数据源
   datasource:
@@ -135,3 +135,37 @@ pagehelper:
   #分页合理化参数，默认值为false。当该参数设置为 true 时，pageNum<=0 时会查询第一页， pageNum>pages（超过总数时），会查询最后一页。默认false 时，直接根据参数进行查询。
   reasonable: false
 ```
+
+- 在dev环境中配置dev的数据源
+```yml
+spring:
+  datasource:
+    druid:
+      url: jdbc:mysql://127.0.0.1:3306/spring_cloud?useUnicode=true&characterEncoding=utf8&autoReconnect=true&failOverReadOnly=false
+      username: panyuanyuan
+      password: j0fF8o5qIgn2ECFdF4v7slS1d/ybbqYWcBEvFzZzgbQd534GBxHohWB34ZVpLArVZ0tvG+chAMHXGlg/k0aakQ==
+      #连接属性
+      connection-properties: connectTimeout=6000;socketTimeout=180000;config.decrypt=true
+      #监控配置
+      stat-view-servlet:
+        #开启监控,生产可以关闭
+        enabled: true
+        #自定义监控路径
+        url-pattern: '/druid/*'
+        #登录用户
+        login-username: druid
+        #密码
+        login-password: druid
+        #是否开启重置按钮功能
+        reset-enable: false
+```
+- 配置dao包扫描路径
+```java
+@Configuration
+@MapperScan(basePackages = "com.kona.springboot.sample.web.dao")
+public class MapperScanConfig {
+}
+```
+
+## 测试
+配置完上面的几个配置之后我们的服务就对接好了mybatis, 此时我们可以配置mybatis-generator进行测试了, 这个我们已经在基础组件里面说明了, 此处就不在演示, 好了,mybatis的集成以及pagehelper 就完成了
